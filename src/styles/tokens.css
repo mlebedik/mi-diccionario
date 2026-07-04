@@ -1,0 +1,27 @@
+:root {
+  --ink-deep: #142b36;
+  --ink-deep-2: #1b3a4b;
+  --paper: #f3ecda;
+  --ochre: #d9a441;
+  --ochre-dark: #a97c2c;
+  --rust: #b8492e;
+  --sea: #3f7a6b;
+  --sea-light: #7fb7a6;
+  --ink-faint: #b9c7c9;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Work Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--ink-deep-2);
+}

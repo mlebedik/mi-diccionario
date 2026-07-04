@@ -1,0 +1,37 @@
+.btn {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 9px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition:
+    transform 0.1s ease,
+    filter 0.15s ease;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btnPrimary {
+  composes: btn;
+  background: var(--ochre);
+  color: var(--ink-deep);
+  font-weight: 600;
+}
+.btnPrimary:hover {
+  filter: brightness(1.08);
+}
+
+.btnGhost {
+  composes: btn;
+  background: transparent;
+  color: var(--ink-faint);
+  border: 1px solid rgba(243, 236, 218, 0.25);
+}
+.btnGhost:hover {
+  color: var(--paper);
+  border-color: var(--paper);
+}
